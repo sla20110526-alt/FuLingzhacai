@@ -1,0 +1,18 @@
+# Codex material-inspection cache and rendered intermediates
+.codex_tmp_material_review/
+
+# Operating-system metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Generic temporary files
+*.tmp
+*.temp
+~$*
+
+# Local credentials and environment overrides
+.env
+.env.*
+*.pem
+*.key
