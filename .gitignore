@@ -1,5 +1,6 @@
 # Codex material-inspection cache and rendered intermediates
 .codex_tmp_material_review/
+.codex_tmp_evd/
 
 # Operating-system metadata
 Thumbs.db
