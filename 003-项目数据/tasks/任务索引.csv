@@ -1,0 +1,13 @@
+项目ID,任务ID,任务单版本,项目数据绑定卡版本,当前阶段,责任Skill,需求槽位场次镜头范围,任务状态,任务单路径,创建日期
+FLZC-ANIM-013,TASK-001,v001,v001,项目动画风格基线,项目专项动画Profile,全片及1分钟投标试稿,已返回,tasks/TASK-001@v001-动画Profile建立.md,2026-08-16
+FLZC-ANIM-013,TASK-002,v001,v001,项目动画风格基线修订,项目专项动画Profile,全片及1分钟投标试稿主客观镜头比例,已返回,tasks/TASK-002@v001-主客观镜头比例调整.md,2026-08-16
+FLZC-ANIM-013,TASK-003,v001,v001,一分钟投标试稿前期创作,项目专项动画编剧,1分钟试稿创意结构与短文案,已返回,tasks/TASK-003@v001-一分钟试稿创意与短文案.md,2026-08-16
+FLZC-ANIM-013,TASK-003,v002,v001,一分钟投标试稿前期创作返修,项目专项动画编剧,1分钟试稿文案语气与开场返修,已返回,tasks/TASK-003@v002-一分钟试稿文案语气返修.md,2026-08-16
+FLZC-ANIM-013,TASK-004,v001,v001,P0资产规格路由（正式资产生产前）,world-asset-production,EVD-P0；SUB-VC-001；CHR-PP-001～004；SCN-LN-002/SCN-TC-001；PRP-TC-003/004/006；相关P0-ACT,已返回,tasks/TASK-004@v001-P0资产规格路由.md,2026-08-20
+FLZC-ANIM-013,TASK-004,v002,v001,P0分类资产制作直通路由,world-asset-production,SUB-VC-001；CHR-PP-001～004；SCN-LN-002/SCN-TC-001；PRP-TC-003/004/006；相关P0-ACT,已返回,tasks/TASK-004@v002-资产制作直通路由.md,2026-08-20
+FLZC-ANIM-013,TASK-004,v003,v001,P0分类资产批次生产路由,world-asset-production,BATCH-SUB-P0；BATCH-CHR-P0；BATCH-SCN-P0；BATCH-ENV-P0；BATCH-PRP-P0；BATCH-ACT-P0,已返回,tasks/TASK-004@v003-分类批次资产路由.md,2026-08-20
+FLZC-ANIM-013,TASK-004-B02,v001,v001,P0人物批次跨年代Prompt草案,image-prompt-production,CHR-PP-001～004,已取消,tasks/TASK-004-B02@v001-BATCH-CHR-P0劳动人物阵列Prompt包.md,2026-08-21
+FLZC-ANIM-013,TASK-004-B02,v002,v001,P0人物批次双年代拆分,character-asset-production,B02-LQ：CHR-PP-001/002；B02-XD：CHR-PP-003/004,已返回,tasks/TASK-004-B02@v002-双年代人物生产任务单.md,2026-08-21
+FLZC-ANIM-013,TASK-004-B02,v003,v001,P0人物双年代造型假设测试,image-prompt-production（用户例外测试）,B02-LQ-A；B02-XD-A,已返回,tasks/TASK-004-B02@v003-双年代人物造型假设测试Prompt包.md,2026-08-21
+FLZC-ANIM-013,TASK-004-B02,v004,v001,P0人物绘本风格Prompt返修,image-prompt-production（用户例外测试）,B02-LQ-A-v002；B02-XD-A-v002,已返回,tasks/TASK-004-B02@v004-绘本人物风格返修Prompt包.md,2026-08-21
+FLZC-ANIM-013,TASK-004-B03,v001,v001,P0土地传统院落场景阵列,location-spatial-production（用户手工测试）,SCN-LN-001～003；SCN-TC-001,执行中,tasks/TASK-004-B03@v001-土地传统院落场景阵列Prompt包.md,2026-08-22
